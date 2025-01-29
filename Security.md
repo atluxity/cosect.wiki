@@ -2,7 +2,7 @@
 Decide on a Threat Model: What are you protecting? (e.g., preventing dataset leakage, ensuring PSI results are only visible to authorized parties).
 Minimal Attack Surface: No unnecessary features or dependencies.
 Data Sensitivity: Avoid storing unnecessary logs or plaintext data.
-➡ TODO: Write a short document (or just a bullet list) outlining your security goals & what you must protect.
+* TODO: Write a short document (or just a bullet list) outlining your security goals & what you must protect.
 
 ## Keep Code Simple & Follow Secure Coding Practices
 Avoid unnecessary complexity—the simpler the code, the fewer places for bugs.
